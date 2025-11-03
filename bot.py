@@ -1,4 +1,6 @@
-﻿from telegram import Update, ReplyKeyboardMarkup
+﻿from keep_alive import keep_alive
+keep_alive()
+from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes, Defaults
 from telegram.constants import ParseMode #для ссылок
 import os
