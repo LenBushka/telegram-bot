@@ -1,8 +1,10 @@
 ﻿from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes, Defaults
 from telegram.constants import ParseMode #для ссылок
-# Вставьте сюда токен, который вы получили у @BotFather
-TOKEN = "8442051219:AAGzk30TYOfLRk6aB8qQ-RA1JbNus2v5dok"
+import os
+from dotenv import load_dotenv
+load_dotenv()
+TOKEN = os.getenv("BOT_TOKEN")
 
 # --- Команда /start ---
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
